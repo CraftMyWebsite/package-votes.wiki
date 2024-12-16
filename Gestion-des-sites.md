@@ -1,8 +1,8 @@
-Après avoir créer vos récompenses, passons à la création de vos sites de votes 
+Après avoir créé vos récompenses, passons à la création de vos sites de votes.
 
-Nous proposons une liste de sites déjà intégré, ce qui permet de bénéficier de la vérification des votes en passant par l'api de ses sites 
+Nous proposons une liste de sites déjà intégrés, ce qui permet de bénéficier de la vérification des votes en passant par l'API de ces sites.
 
-Voici notre liste actuel : 
+Voici notre liste actuelle :
 
 * https://serveur-prive.net/
 * https://serveur-minecraft-vote.fr/
@@ -15,18 +15,18 @@ Voici notre liste actuel :
 * https://www.serveurs-minecraft.org/
 
 
-**Il est possible de demander à rajouter un site depuis une [issue](https://github.com/CraftMyWebsite/package-votes/issues/new?assignees=&labels=&projects=&template=AddSite.md&title=%5BNEW+WEBSITE%5D)**
+**Il est possible de demander l'ajout d'un site via un [issue](https://github.com/CraftMyWebsite/package-votes/issues/new?assignees=&labels=&projects=&template=AddSite.md&title=%5BNEW+WEBSITE%5D)**
 
 
 Pour ajouter un site : 
 
 ![image](https://github.com/user-attachments/assets/5ac143fb-a33a-4e8b-b1e5-a60d3d13c7bb)
 
-Sélectionné la récompense créer juste avant 
+SSélectionnez la récompense créée juste avant.
 
-Puis votre titre, selon les thèmes, le temps sera affiché entre chaque vote 
+Puis, choisissez votre titre. Selon les paramètres, le temps sera affiché entre chaque vote.
 
-Le lien qui redirige vers la page vote d'un des sites que vous avez choisi 
+Indiquez le lien qui redirige vers la page de vote d'un des sites que vous avez choisis.
 
-Le code API, dans la plus pars des cas celui-ci est dans l'url ou sinon il faut aller le récupérer sur le site en question 
-N'hésitez pas à tester avant d'ajouter ! 
+Entrez le code API. Dans la plupart des cas, celui-ci est dans l'URL, ou sinon, il faut le récupérer directement sur le site en question.
+N'hésitez pas à tester avant d'ajouter !
