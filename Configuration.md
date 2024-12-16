@@ -7,4 +7,4 @@ Celui - ci vous permet de configurer les premiers points du package
 - l'api local
 - Si la connexion est nécessaire pour voter 
 
-![image](https://github.com/user-attachments/assets/507429d9-9ce0-4b69-b268-cd9a6a8aaa50)
+![image](https://github.com/user-attachments/assets/42720763-33d5-4d14-9cff-b64fd679bab9)
